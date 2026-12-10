@@ -4,9 +4,9 @@
 
 메모리카드의 촬영본을 여러 위치로 복사하고, SHA-256 해시로 원본과 복사본을 대조하는 데스크톱 앱입니다.
 
-**[다운로드](https://github.com/VULCAN-HUB/BackupSafe/releases/tag/Beta-Ver.0.1.0)** · **[사용 안내](#사용법)**
+**[다운로드](https://github.com/unknown8563/BackupSafe/releases/tag/Beta-Ver.0.1.0)** · **[사용 안내](#사용법)**
 
-제작: **Unknown** · [홈페이지](https://vulcan-hub.github.io/) · [YouTube](https://www.youtube.com/@unknown8563)
+제작: **Unknown** · [홈페이지](https://unknown8563.github.io/) · [YouTube](https://www.youtube.com/@unknown8563)
 
 ## 기능
 
@@ -34,13 +34,13 @@
 
 ## 버전 기록
 
-버전별 변경 내용은 [Releases](https://github.com/VULCAN-HUB/BackupSafe/releases)에 있습니다.
+버전별 변경 내용은 [Releases](https://github.com/unknown8563/BackupSafe/releases)에 있습니다.
 
 ## 라이선스·공개 정책
 
 현재 공개 저장소에 별도의 LICENSE 파일이 없습니다. 소스·배포물의 재배포 및 수정 이용 조건은 별도 확인이 필요합니다.
 
-[공개 정책: VULCAN-0.3](https://github.com/VULCAN-HUB/RawBaker/blob/main/PUBLICATION_POLICY.md)
+[공개 정책: VULCAN-0.3](https://github.com/unknown8563/RawBaker/blob/main/PUBLICATION_POLICY.md)
 
 ---
 
